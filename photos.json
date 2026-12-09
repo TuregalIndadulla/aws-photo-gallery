@@ -1,0 +1,10 @@
+[
+  {"title":"Mountain Peaks","description":"Snow-covered mountains beneath a bright blue sky.","image":"photos/mountain.jpg"},
+  {"title":"Tropical Beach","description":"Palm trees beside clear turquoise water.","image":"photos/beach.jpg"},
+  {"title":"Forest Path","description":"Warm sunlight filtering through a green forest.","image":"photos/forest.jpg"},
+  {"title":"Alpine Lake","description":"A quiet lake reflecting the mountains.","image":"photos/lake.jpg"},
+  {"title":"Golden Sunset","description":"A colourful sunset over the ocean.","image":"photos/sunset.jpg"},
+  {"title":"City Lights","description":"A city skyline glowing at dusk.","image":"photos/city-skyline.jpg"},
+  {"title":"Sunflower Field","description":"Bright sunflowers in the evening light.","image":"photos/sunflower-field.jpg"},
+  {"title":"Forest Waterfall","description":"A waterfall surrounded by lush greenery.","image":"photos/waterfall.jpg"}
+]
