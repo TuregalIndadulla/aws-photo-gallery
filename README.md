@@ -4,7 +4,7 @@ A responsive static photo gallery hosted on **Amazon S3**, built using HTML, CSS
 
 ## 🌐 Live Website
 
-**[View AWS Photo Gallery](http://aws-photo-gallery-7299.s3-website-us-east-1.amazonaws.com)**
+**[View AWS Photo Gallery](http://aws-photo-gallery-indadulla-2026.s3-website-us-east-1.amazonaws.com/)**
 
 ## 📂 GitHub Repository
 
